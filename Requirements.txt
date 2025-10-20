@@ -1,0 +1,22 @@
+🏭 Quiz : Comprendre et Optimiser vos Flux Industriels 🏭
+Chez Fractus, nous aimons partager des cas concrets pour illustrer comment nous aidons nos clients à comprendre et optimiser leurs flux industriels. Aujourd'hui, nous vous proposons un quiz pour tester vos connaissances en gestion de production !
+Cas d'Étude
+Imaginons un poste de travail avec les hypothèses suivantes :
+📦 Stock de Matière Première : 100 pièces. 
+⏰ Horaire de Travail : Un opérateur travaille de 10h à 18h du Lundi au Vendredi. 
+🔧 Production et Consommation : Le poste produit 5 produits par heure et consomme 2 pièces de matière première par produit. 
+📦 Stock de Produits Finis : Capacité maximale de 60 pièces.
+
+Nous proposons de réaliser une simulation discrète avec un pas de temps de simulation heure par heure. La simulation commence à T0 = Lundi 8h.
+Question
+D'après vous, à quel moment la production s'arrête-t-elle et pourquoi ?
+Indice : Pensez à la fois au stock de matière première et au stock de produits finis.
+
+Options de Réponse
+A) Lundi, à 14h, car le stock de matière première est épuisé. 
+B) Mardi, à 12h, car le stock de matière première est épuisé.
+C) Mardi, à 14h, car le stock de produits finis est plein. 
+D) Mercredi, à 16h, car le stock de produits finis est plein.
+
+💬 Partagez vos retours d'expérience : Comment gérez-vous la production et les stocks dans votre entreprise ? Partagez vos méthodes et astuces en commentaires !
+#Fractus #Production #GestionDesStocks #IngénierieSystème #Optimisation #Innovation
